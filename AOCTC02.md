@@ -1,1 +1,1 @@
-[Script code](AOC_sample/Folder01/AOCTC02 )
+[Script code](https://github.com/lmanalastas/AOC_sample/blob/master/Folder01/AOCTC02)
